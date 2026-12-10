@@ -1,0 +1,35 @@
+# Raw videos
+data/raw_videos/
+data/test_videos/
+
+# Generated data
+data/output/
+data/unity_motion/
+data/processed/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+
+# Private information
+.env
+.env.*
+!.env.example
+
+# Temporary files
+.DS_Store
+Thumbs.db
