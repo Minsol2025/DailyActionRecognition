@@ -1,0 +1,5 @@
+{
+  "walking": 0,
+  "sitting": 1,
+  "picking_up": 2
+}

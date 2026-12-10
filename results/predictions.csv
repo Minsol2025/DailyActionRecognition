@@ -1,0 +1,4 @@
+﻿video,true_label,true_id,predicted_label,predicted_id,confidence,correct,frames,sequences,prob_walking,prob_sitting,prob_picking_up
+walking_03_processed.npy,walking,0,walking,0,0.6223180294036865,True,151,9,0.6223180294036865,0.11169649660587311,0.26598554849624634
+sitting_03_processed.npy,sitting,1,walking,0,0.568764865398407,False,120,7,0.568764865398407,0.12997673451900482,0.301258385181427
+picking_03_processed.npy,picking_up,2,walking,0,0.5760975480079651,False,164,9,0.5760975480079651,0.1379101574420929,0.285992294549942
